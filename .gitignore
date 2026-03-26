@@ -1,0 +1,16 @@
+# Virtual env
+.venv/
+
+# Env files
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Vector DB / generated data
+db/
+chroma_db/
+
+# Mac
+.DS_Store
